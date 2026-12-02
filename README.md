@@ -11,7 +11,7 @@ working on applied AI research and teaching databases, software engineering and 
 
 **Projects & tools**
 - [ASR Benchmarking in German medical contexts](https://ecapx.github.io/asr-benchmarking/): speech recognition models compared on clinical German
-- [TeXify](https://github.com/thomas-schuster/texify): VS Code extension for LaTeX workflows ([Marketplace](https://marketplace.visualstudio.com/items?itemName=ThomasSchuster.texify))
+- [TeXify](https://github.com/thomas-schuster/texify): VS Code extension for LaTeX workflows ([VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ThomasSchuster.texify) · [Open VSX](https://open-vsx.org/extension/ThomasSchuster/texify))
 - [docker-database](https://github.com/thomas-schuster/docker-database): PostgreSQL in Docker, ready to use for database courses
 
 **Teaching** happens at [@hochschule-pforzheim](https://github.com/hochschule-pforzheim).
