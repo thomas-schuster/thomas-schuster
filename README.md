@@ -16,4 +16,4 @@ working on applied AI research and teaching databases, software engineering and 
 
 **Teaching** happens at [@hochschule-pforzheim](https://github.com/hochschule-pforzheim).
 
-🌐 [thomas-schuster.com](https://thomas-schuster.com) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=r1fJp0QAAAAJ) · 🆔 [ORCID](https://orcid.org/0000-0002-9539-1627)
+🌐 [thomas-schuster.com](https://thomas-schuster.com) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=r1fJp0QAAAAJ) · 🔬 [ResearchGate](https://www.researchgate.net/profile/Thomas-Schuster) · 🆔 [ORCID](https://orcid.org/0000-0002-9539-1627)
